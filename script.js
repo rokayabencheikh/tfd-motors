@@ -51,7 +51,16 @@ function changeLanguage(lang) {
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
     localStorage.setItem("tfd-language", lang);
-}
+const languageNames = {
+    en: "English",
+    fr: "Français",
+    ar: "العربية"
+};
+
+document.getElementById("current-language").textContent =
+    languageNames[lang];
+
+closeLanguages(); }
 
 const savedLanguage = localStorage.getItem("tfd-language") || "en";
 changeLanguage(savedLanguage);
