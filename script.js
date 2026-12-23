@@ -56,3 +56,20 @@ function changeLanguage(lang) {
 const savedLanguage = localStorage.getItem("tfd-language") || "en";
 changeLanguage(savedLanguage);
 
+
+function toggleLanguages() {
+    document.getElementById("language-menu")
+        .classList.toggle("show");
+}
+
+function closeLanguages() {
+    document.getElementById("language-menu")
+        .classList.remove("show");
+}
+
+document.addEventListener("click", function(event) {
+    if (!event.target.closest(".language-dropdown")) {
+        closeLanguages();
+    }
+});
+
