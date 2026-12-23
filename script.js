@@ -51,11 +51,19 @@ function changeLanguage(lang) {
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
     localStorage.setItem("tfd-language", lang);
+    function toggleLanguages() {
+    document.getElementById("language-menu").classList.toggle("show");
+}
+
+function closeLanguages() {
+    document.getElementById("language-menu").classList.remove("show");
+}
 const languageNames = {
     en: "EN",
     fr: "FR",
     ar: "AR"
 };
+    
 
 document.getElementById("current-language").textContent =
     languageNames[lang];
