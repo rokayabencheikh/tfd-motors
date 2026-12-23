@@ -52,15 +52,15 @@ function changeLanguage(lang) {
 
     localStorage.setItem("tfd-language", lang);
 const languageNames = {
-    en: "English",
-    fr: "Français",
-    ar: "العربية"
+    en: "EN",
+    fr: "FR",
+    ar: "AR"
 };
 
 document.getElementById("current-language").textContent =
     languageNames[lang];
 
-closeLanguages(); }
+closeLanguages();
 
 const savedLanguage = localStorage.getItem("tfd-language") || "en";
 changeLanguage(savedLanguage);
