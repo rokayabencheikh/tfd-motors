@@ -29,11 +29,21 @@
         
 
       </div>
-      <div class="language-switcher">
-    <button onclick="changeLanguage('en')">EN</button>
-    <button onclick="changeLanguage('fr')">FR</button>
-    <button onclick="changeLanguage('ar')">AR</button>
-</div>  
+      
+<div class="language-dropdown">
+    <button class="language-btn" onclick="toggleLanguages()">
+        <i class="fa-solid fa-globe"></i>
+        <span id="current-language">English</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+    </button>
+
+    <div class="language-menu" id="language-menu">
+        <button onclick="changeLanguage('en')">🇬🇧 English</button>
+        <button onclick="changeLanguage('fr')">🇫🇷 Français</button>
+        <button onclick="changeLanguage('ar')">🇩🇿 العربية</button>
+    </div>
+</div>
+ 
 
       
     </nav>
