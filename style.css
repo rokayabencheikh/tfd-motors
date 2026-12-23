@@ -638,43 +638,30 @@ html[dir="rtl"] body {
 
 .language-dropdown {
     position: relative;
-    display: inline-block;
 }
 
 .language-btn {
-    display: flex;
-    align-items: center;
-    gap: 8px;
     background: #d94827;
     color: white;
     border: none;
-    padding: 9px 14px;
+    padding: 9px 13px;
     border-radius: 5px;
-    font-size: 13px;
-    font-weight: 600;
     cursor: pointer;
-    transition: 0.3s;
-}
-
-.language-btn:hover {
-    background: #b9361b;
-}
-
-.language-btn i {
-    font-size: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
 .language-menu {
     display: none;
     position: absolute;
-    top: 115%;
+    top: 110%;
     right: 0;
-    min-width: 145px;
     background: #222;
+    min-width: 130px;
     border-radius: 5px;
     padding: 5px;
     z-index: 9999;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
 .language-menu.show {
@@ -682,21 +669,20 @@ html[dir="rtl"] body {
 }
 
 .language-menu button {
-    width: 100%;
     display: block;
-    text-align: left;
+    width: 100%;
     padding: 10px;
     background: transparent;
     color: white;
     border: none;
+    text-align: left;
     cursor: pointer;
-    font-size: 13px;
 }
 
 .language-menu button:hover {
     background: #d94827;
-    border-radius: 4px;
 }
+
 
 /* TFD Language Selector */
 
