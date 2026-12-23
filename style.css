@@ -650,17 +650,67 @@ html[dir="rtl"] body {
     direction: rtl;
 }
 
-<div class="language-dropdown">
-    <button class="language-btn" onclick="toggleLanguages()">
-        <i class="fa-solid fa-globe"></i>
-        <span id="current-language">English</span>
-        <i class="fa-solid fa-chevron-down arrow"></i>
-    </button>
 
-    <div class="language-menu" id="language-menu">
-        <button onclick="changeLanguage('en')">🇬🇧 English</button>
-        <button onclick="changeLanguage('fr')">🇫🇷 Français</button>
-        <button onclick="changeLanguage('ar')">🇩🇿 العربية</button>
-    </div>
-</div>
+/* Language Selector */
 
+.language-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.language-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #d94827;
+    color: white;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.language-btn:hover {
+    background: #b9361b;
+}
+
+.language-btn i {
+    font-size: 10px;
+}
+
+.language-menu {
+    display: none;
+    position: absolute;
+    top: 115%;
+    right: 0;
+    min-width: 145px;
+    background: #222;
+    border-radius: 5px;
+    padding: 5px;
+    z-index: 9999;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.language-menu.show {
+    display: block;
+}
+
+.language-menu button {
+    width: 100%;
+    display: block;
+    text-align: left;
+    padding: 10px;
+    background: transparent;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.language-menu button:hover {
+    background: #d94827;
+    border-radius: 4px;
+}
