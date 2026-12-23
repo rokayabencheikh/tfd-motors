@@ -40,9 +40,10 @@
     </button>
 
     <div class="language-menu" id="language-menu">
-        <button onclick="changeLanguage('en')">English</button>
-        <button onclick="changeLanguage('fr')">Français</button>
-        <button onclick="changeLanguage('ar')">العربية</button>
+        <button type="button" class="language-btn" onclick="toggleLanguages()">
+    <span id="current-language">EN</span>
+    <span class="language-arrow">▼</span>
+</button>
     </div>
 
 </div>
