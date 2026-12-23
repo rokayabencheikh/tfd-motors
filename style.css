@@ -697,3 +697,73 @@ html[dir="rtl"] body {
     background: #d94827;
     border-radius: 4px;
 }
+
+/* TFD Language Selector */
+
+.navbar {
+    display: flex;
+    align-items: center;
+}
+
+.language-dropdown {
+    position: relative;
+    flex-shrink: 0;
+    margin-left: 20px;
+}
+
+.language-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #d94827;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.language-btn:hover {
+    background: #b9361b;
+}
+
+.language-btn i {
+    font-size: 10px;
+}
+
+.language-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    min-width: 145px;
+    background: #222;
+    border-radius: 5px;
+    padding: 5px;
+    z-index: 9999;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+.language-menu.show {
+    display: block;
+}
+
+.language-menu button {
+    width: 100%;
+    display: block;
+    text-align: left;
+    padding: 10px;
+    background: transparent;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.language-menu button:hover {
+    background: #d94827;
+}
+
