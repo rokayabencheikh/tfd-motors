@@ -405,9 +405,29 @@ img { display: block; max-width: 100%; }
 @media (max-width: 600px) {
   .container { width: min(100% - 36px, 520px); }
   .section { padding: 55px 0; }
-  .navbar { display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: center; }
-  .brand img { width: 120px; height: 55px; }
-  .menu-toggle { display: block; margin-left:0; margin-right:0; }
+  .navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-toggle {
+    display: block;
+    order: 1;
+    margin: 0 auto 0 0;
+}
+
+.language-dropdown {
+    order: 2;
+    margin-left: auto;
+    margin-right: 12px;
+}
+
+.brand {
+    order: 3;
+    margin-left: 0;
+}
   .language-selector{ margin-left:5px; gap:6px; font-size: 11px; }
   .nav-links {
     display: none;
