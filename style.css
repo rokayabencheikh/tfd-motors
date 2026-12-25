@@ -776,19 +776,22 @@ html[dir="rtl"] body {
 .language-menu.show {
     display: block !important;
 }
+  color: white;
 .footer {
     text-align: center;
     font-size: 13px;
     color: #999;
-    margin: 0;
+    margin-top: 15px;
 }
 
 .footer a {
     color: #f45b0b;
     text-decoration: none;
     font-weight: 600;
+    transition: 0.3s;
 }
 
 .footer a:hover {
     color: white;
+    text-decoration: underline;
 }
