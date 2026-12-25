@@ -449,7 +449,7 @@ img { display: block; max-width: 100%; }
 .menu-toggle {
     order: 3;
   right: auto;
-  lefft: 0;
+  left: 0;
     display: block;
     margin: 0 0 0 auto;
 }
