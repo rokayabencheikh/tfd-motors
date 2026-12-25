@@ -403,7 +403,11 @@ img { display: block; max-width: 100%; }
 
 /* PHONE */
 @media (max-width: 600px) {
-  .container { width: min(100% - 36px, 520px); }
+ .container {
+    width: min(calc(100% - 36px), 520px);
+    margin-left: auto;
+    margin-right: auto;
+}
   .section { padding: 55px 0; }
   .navbar {
     display: flex;
@@ -814,4 +818,38 @@ html[dir="rtl"] body {
 .footer a:hover {
     color: white;
     text-decoration: underline;
+}
+/* FIX MOBILE SCREEN WIDTH */
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        width: calc(100% - 36px);
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    section {
+        max-width: 100%;
+    }
 }
