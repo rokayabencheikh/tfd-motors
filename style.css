@@ -405,9 +405,9 @@ img { display: block; max-width: 100%; }
 @media (max-width: 600px) {
   .container { width: min(100% - 36px, 520px); }
   .section { padding: 55px 0; }
-  .navbar { min-height: 72px; gap: 10px; }
+  .navbar { display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: center; }
   .brand img { width: 120px; height: 55px; }
-  .menu-toggle { display: block; margin-left: auto; }
+  .menu-toggle { display: block; margin-left:0; margin-right:0; }
   .language-selector{ margin-left:5px; gap:6px; font-size: 11px; }
   .nav-links {
     display: none;
