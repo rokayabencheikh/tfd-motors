@@ -34,6 +34,12 @@ const translations = {
     }
 };
 
+const languageNames = {
+    en: "EN",
+    fr: "FR",
+    ar: "AR"
+};
+
 function changeLanguage(lang) {
     const selected = translations[lang];
 
@@ -51,35 +57,19 @@ function changeLanguage(lang) {
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
     localStorage.setItem("tfd-language", lang);
-    
+
+    document.getElementById("current-language").textContent =
+        languageNames[lang];
+
+    closeLanguages();
+}
+
+function toggleLanguages() {
+    document.getElementById("language-menu").classList.toggle("show");
+}
 
 function closeLanguages() {
     document.getElementById("language-menu").classList.remove("show");
-}
-const languageNames = {
-    en: "EN",
-    fr: "FR",
-    ar: "AR"
-};
-    
-
-document.getElementById("current-language").textContent =
-    languageNames[lang];
-
-closeLanguages();
-
-const savedLanguage = localStorage.getItem("tfd-language") || "en";
-changeLanguage(savedLanguage);
-
-
-function toggleLanguages() {
-    document.getElementById("language-menu")
-        .classList.toggle("show");
-}
-
-function closeLanguages() {
-    document.getElementById("language-menu")
-        .classList.remove("show");
 }
 
 document.addEventListener("click", function(event) {
@@ -88,3 +78,6 @@ document.addEventListener("click", function(event) {
     }
 });
 
+// Restore saved language
+const savedLanguage = localStorage.getItem("tfd-language") || "en";
+changeLanguage(savedLanguage);
