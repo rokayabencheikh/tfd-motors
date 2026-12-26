@@ -1093,44 +1093,38 @@ img, video {
 }
 .product-carousel {
   width: 100%;
-  height: 430px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  perspective: 1200px;
   overflow: hidden;
+  padding: 30px 0;
 }
 
 .product-grid {
-  position: relative;
-  width: 280px;
-  height: 320px;
-  transform-style: preserve-3d;
-  animation: rotateProducts 15s linear infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  perspective: 1000px;
 }
 
 .product-card {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 320px;
   border-radius: 18px;
   overflow: hidden;
-  backface-visibility: hidden;
-  transform: rotateY(calc(var(--i) * 120deg))
-             translateZ(300px);
+  animation: cardOrbit 6s ease-in-out infinite;
 }
 
 .product-card:nth-child(1) {
-  --i: 0;
+  animation-delay: 0s;
 }
 
 .product-card:nth-child(2) {
-  --i: 1;
+  animation-delay: 2s;
 }
 
 .product-card:nth-child(3) {
-  --i: 2;
+  animation-delay: 4s;
 }
 
 .product-card img {
@@ -1139,31 +1133,30 @@ img, video {
   object-fit: cover;
 }
 
-@keyframes rotateProducts {
-  from {
-    transform: rotateY(0deg);
+@keyframes cardOrbit {
+  0%, 100% {
+    transform: translateZ(0) scale(1);
   }
-  to {
-    transform: rotateY(360deg);
-  }
-}
 
-.product-carousel:hover .product-grid {
-  animation-play-state: paused;
+  25% {
+    transform: translateZ(100px) scale(1.08);
+  }
+
+  50% {
+    transform: translateZ(0) scale(1);
+  }
+
+  75% {
+    transform: translateZ(-80px) scale(0.92);
+  }
 }
 
 @media (max-width: 600px) {
-  .product-carousel {
-    height: 350px;
+  .product-card {
+    height: 220px;
   }
 
   .product-grid {
-    width: 210px;
-    height: 260px;
-  }
-
-  .product-card {
-    transform: rotateY(calc(var(--i) * 120deg))
-               translateZ(220px);
+    gap: 10px;
   }
 }
