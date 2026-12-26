@@ -1093,46 +1093,40 @@ img, video {
 }
 .product-carousel {
   width: 100%;
-  overflow: hidden;
-  padding: 30px 0;
-}
-
-.product-grid {
+  height: 450px;
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 25px;
-  perspective: 1000px;
+  perspective: 1200px;
+  overflow: hidden;
+}
+
+.product-grid {
+  position: relative;
+  width: 260px;
+  height: 300px;
+  transform-style: preserve-3d;
+  animation: rotateProducts 20s linear infinite;
 }
 
 .product-card {
-  position: relative;
-  flex: 1;
-  min-width: 0;
-  height: 320px;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   border-radius: 18px;
   overflow: hidden;
-  animation: cardOrbit 6s ease-in-out infinite;
+  backface-visibility: hidden;
+  transform:
+    rotateY(calc(var(--i) * 72deg))
+    translateZ(350px);
 }
 
-.product-card:nth-child(1) {
-  animation-delay: 0s;
-}
-
-.product-card:nth-child(2) {
-  animation-delay: -1.2s;
-}
-
-.product-card:nth-child(3) {
-  animation-delay: -2.4s;
-}
-.product-card:nth-child(4) {
-  animation-delay: -3.6s;
-}
-
-.product-card:nth-child(5) {
-  animation-delay: -4.8s;
-}
+.product-card:nth-child(1) { --i: 0; }
+.product-card:nth-child(2) { --i: 1; }
+.product-card:nth-child(3) { --i: 2; }
+.product-card:nth-child(4) { --i: 3; }
+.product-card:nth-child(5) { --i: 4; }
 
 .product-card img {
   width: 100%;
@@ -1140,30 +1134,28 @@ img, video {
   object-fit: cover;
 }
 
-@keyframes cardOrbit {
-  0%, 100% {
-    transform: translateZ(0) scale(1);
+@keyframes rotateProducts {
+  from {
+    transform: rotateY(0deg);
   }
-
-  25% {
-    transform: translateZ(100px) scale(1.08);
-  }
-
-  50% {
-    transform: translateZ(0) scale(1);
-  }
-
-  75% {
-    transform: translateZ(-80px) scale(0.92);
+  to {
+    transform: rotateY(360deg);
   }
 }
 
 @media (max-width: 600px) {
-  .product-card {
-    height: 220px;
+  .product-carousel {
+    height: 350px;
   }
 
   .product-grid {
-    gap: 10px;
+    width: 190px;
+    height: 230px;
+  }
+
+  .product-card {
+    transform:
+      rotateY(calc(var(--i) * 72deg))
+      translateZ(240px);
   }
 }
