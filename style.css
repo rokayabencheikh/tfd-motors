@@ -365,7 +365,11 @@ img { display: block; max-width: 100%; }
 }
 
 .about-next {
-    transform: translateY(-50%);
+    transform: none;
+   bottom: auto;
+   left: auto;
+   right: 20px;
+   top: 20px;
 }
 }
 
