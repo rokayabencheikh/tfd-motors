@@ -1225,3 +1225,13 @@ img, video {
     width: 100%;
     height: auto;
 }
+.back-home {
+    background: var(--orange);
+    color: white;
+    border: none;
+}
+
+.back-home:hover {
+    background: #d94827;
+    color: white;
+}
