@@ -322,27 +322,18 @@ img { display: block; max-width: 100%; }
 
 .about-next {
     position: absolute;
-    top: 20px;
-    right: 20px;
-    left: auto;
-    bottom: auto;
-    transform: skewX(5deg);
-
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%) skewX(5deg);
     width: 45px;
     height: 45px;
-
     border: none;
     border-radius: 50%;
     background: var(--orange);
-    color: #fff;
-
+    color: white;
     font-size: 22px;
     cursor: pointer;
-    z-index: 10;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    z-index: 5;
 }
 
 @media (max-width: 900px) {
