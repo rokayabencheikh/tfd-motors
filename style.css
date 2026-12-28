@@ -341,10 +341,8 @@ img { display: block; max-width: 100%; }
     grid-template-columns: 1fr;
   }
 
-  .about-copy,
-  .about-photo {
-    grid-column: 1;
-  }
+
+  
 
  .about-photo {
     min-height: 320px;
