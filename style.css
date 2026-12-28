@@ -306,7 +306,7 @@ img { display: block; max-width: 100%; }
   grid-column: 2;
   width: 100%;
   min-height: 350px;
-  background: url("images/production.jpeg") center / cover no-repeat;
+  background: url("images/UNIT4.jpeg") center / cover no-repeat;
   border-left: 5px solid var(--orange);
   transform: skewX(-5deg);
   transform-origin: left center;
