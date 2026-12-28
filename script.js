@@ -91,9 +91,7 @@ const aboutImages = [
 let currentAboutImage = 0;
 
 function changeAboutImage(direction) {
-    currentAboutImage =
-        (currentAboutImage + direction + aboutImages.length)
-        % aboutImages.length;
+    currentAboutImage = (currentAboutImage + 1) % aboutImages.length;
 
     document.getElementById("about-slider-image").src =
         aboutImages[currentAboutImage];
