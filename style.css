@@ -328,18 +328,7 @@ img { display: block; max-width: 100%; }
   }
 }
 
-@media (max-width: 900px) {
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
 
-  .about-copy,
-  .about-photo {
-    grid-column: 1;
-  }
-
- 
-}
 
   
 
