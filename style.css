@@ -337,29 +337,31 @@ img { display: block; max-width: 100%; }
 }
 
 @media (max-width: 900px) {
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
 
+    .about-copy {
+        grid-column: 1;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
 
-  
+    .about-photo {
+        grid-column: 1;
+        min-height: 320px;
+        transform: none;
+    }
 
- .about-photo {
-    min-height: 320px;
-    transform: none;
+    .about-photo img {
+        height: 320px;
+    }
+
+    .about-next {
+        transform: translateY(-50%);
+    }
 }
-
-.about-photo img {
-    height: 320px;
-}
-
-.about-next {
-    transform: translateY(-50%);
-   
-}
-}
-
-
 
   
 
