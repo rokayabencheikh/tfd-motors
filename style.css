@@ -965,6 +965,21 @@ img, video {
     min-height: 76px;
     gap: 0;
   }
+   .video-container {
+    width: 100%;
+    max-width: none;
+    padding: 3px;
+    border: 3px solid var(--orange);
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    display: block;
+}
 
   .language-dropdown {
     position: absolute;
