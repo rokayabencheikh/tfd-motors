@@ -311,6 +311,31 @@ img { display: block; max-width: 100%; }
   transform: skewX(-5deg);
   transform-origin: left center;
 }
+.about-photo img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-slider-controls {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%) skewX(5deg);
+    z-index: 2;
+}
+
+.about-slider-controls button {
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--orange);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
 
 @media (max-width: 900px) {
   .about-grid {
