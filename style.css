@@ -437,7 +437,7 @@ img { display: block; max-width: 100%; }
 /* PHONE */
 @media (max-width: 600px) {
  .container {
-    width: min(calc(100% - 44px), 520px);
+    width: min(calc(100% - 36px), 520px);
     margin-left: auto;
     margin-right: auto;
 }
