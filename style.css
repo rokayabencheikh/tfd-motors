@@ -1202,35 +1202,45 @@ img, video {
       translateZ(240px);
   }
 }
-/* VIDEO PAGE */
+/* VIDEO PAGE - DESKTOP */
 
 .video-page {
-    min-height: 80vh;
-    padding: 70px 20px;
+    min-height: calc(100vh - 90px);
+    box-sizing: border-box;
+    padding: 25px 30px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
+    gap: 10px;
 }
 
-.video-page h2{
-   color: var(--orange);
+.video-page h2 {
+    color: var(--orange);
+    margin: 0;
 }
+
 .video-page p {
-    width: 100%;
-    text-align: center;
+    margin: 0 0 12px;
 }
 
 .video-container {
-    width: 100%;
-    max-width: 1000px;
-    margin: 20px auto;
+    width: min(85%, 1000px);
+    max-height: 65vh;
+    margin: 0 auto;
+    padding: 5px;
+    border: 3px solid var(--orange);
+    border-radius: 16px;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 0 22px rgba(217, 72, 39, 0.20);
 }
 
 .video-container video {
     display: block;
     width: 100%;
-    height: auto;
+    max-height: 63vh;
+    object-fit: contain;
+    border-radius: 10px;
 }
-
