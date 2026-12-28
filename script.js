@@ -81,3 +81,20 @@ document.addEventListener("click", function(event) {
 // Restore saved language
 const savedLanguage = localStorage.getItem("tfd-language") || "en";
 changeLanguage(savedLanguage);
+
+const aboutImages = [
+    "images/UNIT4.jpeg",
+    "images/UNIT1.jpeg",
+    "images/UNIT2.jpeg"
+];
+
+let currentAboutImage = 0;
+
+function changeAboutImage(direction) {
+    currentAboutImage =
+        (currentAboutImage + direction + aboutImages.length)
+        % aboutImages.length;
+
+    document.getElementById("about-slider-image").src =
+        aboutImages[currentAboutImage];
+}
