@@ -338,18 +338,7 @@ img { display: block; max-width: 100%; }
     grid-column: 1;
   }
 
-  .about-photo {
-    min-height: 320px;
-    transform: none;
-}
-
-.about-photo img {
-    height: 320px;
-}
-
-.about-next {
-    transform: translateY(-50%);
-}
+ 
 }
 
   
