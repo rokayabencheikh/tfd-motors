@@ -303,13 +303,37 @@ img { display: block; max-width: 100%; }
 }
 
 .about-photo {
-  grid-column: 2;
-  width: 100%;
-  min-height: 550px;
-  background: url("images/UNIT4.jpeg") center / cover no-repeat;
-  border-left: 5px solid var(--orange);
-  transform: skewX(-5deg);
-  transform-origin: left center;
+    grid-column: 2;
+    width: 100%;
+    min-height: 450px;
+    position: relative;
+    overflow: hidden;
+    border-left: 5px solid var(--orange);
+    transform: skewX(-5deg);
+    transform-origin: left center;
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.about-next {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%) skewX(5deg);
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--orange);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 5;
 }
 
 @media (max-width: 900px) {
@@ -322,10 +346,18 @@ img { display: block; max-width: 100%; }
     grid-column: 1;
   }
 
-  .about-photo {
-    min-height: 230px;
+ .about-photo {
+    min-height: 320px;
     transform: none;
-  }
+}
+
+.about-photo img {
+    height: 320px;
+}
+
+.about-next {
+    transform: translateY(-50%);
+}
 }
 
 
