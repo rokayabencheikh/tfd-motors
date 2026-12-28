@@ -304,8 +304,8 @@ img { display: block; max-width: 100%; }
 
 .about-photo {
   grid-column: 2;
-  width: 90%;
-  min-height: 350px;
+  width: 100%;
+  min-height: 450px;
   background: url("images/UNIT4.jpeg") center / cover no-repeat;
   border-left: 5px solid var(--orange);
   transform: skewX(-5deg);
