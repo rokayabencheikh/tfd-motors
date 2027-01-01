@@ -1,0 +1,393 @@
+
+/* =====================================
+   ABOUT PAGE - TFD MOTORS
+===================================== */
+
+.about-page {
+    background: #111;
+    color: #fff;
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.about-hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.85)),
+        url("images/about-bg.jpg") center/cover no-repeat;
+}
+
+.about-hero h1 {
+    font-size: 55px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 span {
+    color: #f45b0b;
+}
+
+.about-hero p {
+    max-width: 750px;
+    margin: auto;
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   COMPANY INTRODUCTION
+===================================== */
+
+.company-section {
+    padding: 85px 7%;
+    background: #171717;
+}
+
+.company-container {
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+    gap: 55px;
+}
+
+.company-image {
+    height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.company-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.company-info h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.company-info h2 span {
+    color: #f45b0b;
+}
+
+.company-info p {
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.company-line {
+    width: 75px;
+    height: 4px;
+    background: #f45b0b;
+    margin: 20px 0;
+}
+
+
+/* =====================================
+   FOUNDER SECTION
+===================================== */
+
+.founder-section {
+    padding: 85px 5%;
+
+    background:
+        linear-gradient(
+            120deg,
+            #101010,
+            #191919,
+            #101010
+        );
+
+    scroll-margin-top: 100px;
+}
+
+.founder-title {
+    text-align: center;
+    font-size: 45px;
+    font-weight: 900;
+    margin-bottom: 65px;
+}
+
+.founder-title span {
+    color: #f45b0b;
+}
+
+.founder-container {
+    max-width: 1350px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+
+    gap: 55px;
+    align-items: center;
+}
+
+
+/* =====================================
+   FOUNDER IMAGE
+===================================== */
+
+.founder-image {
+    height: 550px;
+
+    border: 5px solid #f45b0b;
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 0 25px rgba(244,91,11,.12);
+}
+
+.founder-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =====================================
+   FOUNDER INFORMATION
+===================================== */
+
+.founder-info h2 {
+    font-size: 70px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.founder-info h3 {
+    color: #f45b0b;
+    font-size: 32px;
+    font-style: italic;
+
+    margin: 10px 0 30px;
+}
+
+.founder-line {
+    width: 75%;
+    height: 4px;
+
+    background: #f45b0b;
+
+    margin-bottom: 30px;
+}
+
+.founder-info p {
+    color: #ddd;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   FOUNDER VALUES
+===================================== */
+
+.founder-values {
+    display: flex;
+    justify-content: space-around;
+
+    margin-top: 45px;
+}
+
+.founder-value {
+    flex: 1;
+    text-align: center;
+
+    border-right: 2px solid #f45b0b;
+
+    padding: 10px;
+}
+
+.founder-value:last-child {
+    border-right: none;
+}
+
+.founder-value i {
+    color: #f45b0b;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.founder-value h4 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+
+/* =====================================
+   FOUNDER FOOTER
+===================================== */
+
+.founder-footer {
+    max-width: 1400px;
+    margin: 75px auto 0;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 5px;
+
+    text-align: center;
+    white-space: nowrap;
+}
+
+.founder-footer span {
+    flex: 1;
+    height: 3px;
+    background: #f45b0b;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .company-container {
+        grid-template-columns: 1fr;
+    }
+
+    .founder-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .founder-image {
+        max-width: 600px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .founder-info {
+        max-width: 700px;
+        margin: auto;
+    }
+
+    .founder-info h2 {
+        font-size: 55px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .about-hero {
+        min-height: 300px;
+    }
+
+    .about-hero h1 {
+        font-size: 34px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+
+
+    .company-section {
+        padding: 55px 6%;
+    }
+
+    .company-image {
+        height: 280px;
+    }
+
+    .company-info h2 {
+        font-size: 30px;
+    }
+
+
+    .founder-section {
+        padding: 55px 6%;
+    }
+
+    .founder-title {
+        font-size: 29px;
+        margin-bottom: 40px;
+    }
+
+    .founder-image {
+        height: 380px;
+    }
+
+    .founder-info h2 {
+        font-size: 43px;
+    }
+
+    .founder-info h3 {
+        font-size: 22px;
+    }
+
+    .founder-info p {
+        font-size: 16px;
+    }
+
+    .founder-values {
+        gap: 5px;
+    }
+
+    .founder-value i {
+        font-size: 27px;
+    }
+
+    .founder-value h4 {
+        font-size: 12px;
+    }
+
+    .founder-footer {
+        font-size: 9px;
+        letter-spacing: 2px;
+        gap: 8px;
+    }
+
+}
+
+
+/* =====================================
+   ARABIC RTL
+===================================== */
+
+html[dir="rtl"] .founder-info,
+html[dir="rtl"] .company-info {
+    text-align: right;
+}
+
+html[dir="rtl"] .founder-value {
+    border-right: none;
+    border-left: 2px solid #f45b0b;
+}
+
+html[dir="rtl"] .founder-value:last-child {
+    border-left: none;
+}
