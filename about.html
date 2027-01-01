@@ -1,0 +1,775 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | TFD Motors</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+/* ==============================
+   ABOUT PAGE
+============================== */
+
+.about-page {
+    background: #111;
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* HERO */
+
+.about-hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+    background:
+        linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.85)),
+        url("images/about-bg.jpg") center/cover no-repeat;
+}
+
+.about-hero h1 {
+    font-size: 55px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 span {
+    color: #f45b0b;
+}
+
+.about-hero p {
+    max-width: 750px;
+    margin: auto;
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* COMPANY INTRODUCTION */
+
+.company-section {
+    padding: 85px 7%;
+    background: #171717;
+}
+
+.company-container {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.company-image {
+    height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.company-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.company-info h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.company-info h2 span {
+    color: #f45b0b;
+}
+
+.company-info p {
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.company-line {
+    width: 75px;
+    height: 4px;
+    background: #f45b0b;
+    margin: 20px 0;
+}
+
+
+/* ==============================
+   FOUNDER SECTION
+============================== */
+
+.founder-section {
+    padding: 85px 5%;
+    background:
+        linear-gradient(120deg, #101010, #191919, #101010);
+    scroll-margin-top: 100px;
+}
+
+.founder-title {
+    text-align: center;
+    font-size: 45px;
+    font-weight: 900;
+    margin-bottom: 65px;
+}
+
+.founder-title span {
+    color: #f45b0b;
+}
+
+.founder-container {
+    max-width: 1350px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+
+    gap: 55px;
+    align-items: center;
+}
+
+/* FOUNDER PHOTO */
+
+.founder-image {
+    height: 550px;
+    border: 5px solid #f45b0b;
+    border-radius: 22px;
+    overflow: hidden;
+
+    box-shadow: 0 0 25px rgba(244,91,11,.12);
+}
+
+.founder-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* FOUNDER DETAILS */
+
+.founder-info h2 {
+    font-size: 70px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.founder-info h3 {
+    color: #f45b0b;
+    font-size: 32px;
+    font-style: italic;
+    margin: 10px 0 30px;
+}
+
+.founder-line {
+    width: 75%;
+    height: 4px;
+    background: #f45b0b;
+    margin-bottom: 30px;
+}
+
+.founder-info p {
+    color: #ddd;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+/* FOUNDER VALUES */
+
+.founder-values {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 45px;
+}
+
+.founder-value {
+    flex: 1;
+    text-align: center;
+    border-right: 2px solid #f45b0b;
+    padding: 10px;
+}
+
+.founder-value:last-child {
+    border-right: none;
+}
+
+.founder-value i {
+    color: #f45b0b;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.founder-value h4 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* FOOTER LINE */
+
+.founder-footer {
+    max-width: 1400px;
+    margin: 75px auto 0;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 5px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.founder-footer span {
+    flex: 1;
+    height: 3px;
+    background: #f45b0b;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 900px) {
+
+    .company-container {
+        grid-template-columns: 1fr;
+    }
+
+    .founder-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .founder-image {
+        max-width: 600px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .founder-info {
+        max-width: 700px;
+        margin: auto;
+    }
+
+    .founder-info h2 {
+        font-size: 55px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .about-hero {
+        min-height: 300px;
+    }
+
+    .about-hero h1 {
+        font-size: 34px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+
+    .company-section {
+        padding: 55px 6%;
+    }
+
+    .company-image {
+        height: 280px;
+    }
+
+    .company-info h2 {
+        font-size: 30px;
+    }
+
+    .founder-section {
+        padding: 55px 6%;
+    }
+
+    .founder-title {
+        font-size: 29px;
+        margin-bottom: 40px;
+    }
+
+    .founder-image {
+        height: 380px;
+    }
+
+    .founder-info h2 {
+        font-size: 43px;
+    }
+
+    .founder-info h3 {
+        font-size: 22px;
+    }
+
+    .founder-info p {
+        font-size: 16px;
+    }
+
+    .founder-values {
+        gap: 5px;
+    }
+
+    .founder-value i {
+        font-size: 27px;
+    }
+
+    .founder-value h4 {
+        font-size: 12px;
+    }
+
+    .founder-footer {
+        font-size: 9px;
+        letter-spacing: 2px;
+        gap: 8px;
+    }
+
+}
+
+/* RTL */
+
+html[dir="rtl"] .founder-info,
+html[dir="rtl"] .company-info {
+    text-align: right;
+}
+
+html[dir="rtl"] .founder-value {
+    border-right: none;
+    border-left: 2px solid #f45b0b;
+}
+
+html[dir="rtl"] .founder-value:last-child {
+    border-left: none;
+}
+
+    </style>
+
+</head>
+
+
+<body class="about-page">
+
+
+<!-- ==============================
+     NAVIGATION BAR
+============================== -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span>TFD</span> MOTORS
+    </a>
+
+    <nav>
+
+        <a href="index.html" data-i18n="home">Home</a>
+
+        <a href="about.html" class="active"
+        data-i18n="about">About Us</a>
+
+        <a href="products.html"
+        data-i18n="products">Products</a>
+
+        <a href="contact.html"
+        data-i18n="contact">Contact</a>
+
+    </nav>
+
+
+    <!-- LANGUAGE MENU -->
+
+    <div class="language-dropdown">
+
+        <button class="language-btn"
+        onclick="toggleLanguages()">
+
+            <span id="current-language">EN</span>
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+        <div class="language-menu" id="language-menu">
+
+            <button type="button"
+            onclick="selectLanguage('EN')">EN</button>
+
+            <button type="button"
+            onclick="selectLanguage('FR')">FR</button>
+
+            <button type="button"
+            onclick="selectLanguage('AR')">AR</button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ==============================
+     HERO SECTION
+============================== -->
+
+<section class="about-hero">
+
+    <div>
+
+        <h1 data-i18n="aboutTitle">
+            ABOUT <span>TFD MOTORS</span>
+        </h1>
+
+        <p data-i18n="aboutDescription">
+            Discover our journey, our vision and our commitment
+            to delivering quality products and supporting
+            local manufacturing in Algeria.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     COMPANY INTRODUCTION
+============================== -->
+
+<section class="company-section">
+
+    <div class="company-container">
+
+        <div class="company-image">
+
+            <img src="images/company.jpg"
+            alt="TFD Motors Company">
+
+        </div>
+
+
+        <div class="company-info">
+
+            <h2 data-i18n="whoWeAre">
+                WHO <span>WE ARE</span>
+            </h2>
+
+            <div class="company-line"></div>
+
+            <p data-i18n="companyDescription">
+
+                TFD Motors is an Algerian company committed
+                to the development and manufacturing of
+                automotive and motorcycle products.
+
+                Our goal is to provide reliable solutions,
+                maintain high quality standards and contribute
+                to the growth of local industry.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     FOUNDER SECTION
+============================== -->
+
+<section class="founder-section" id="founder">
+
+    <h2 class="founder-title"
+    data-i18n="meetFounder">
+
+        MEET OUR <span>FOUNDER</span>
+
+    </h2>
+
+
+    <div class="founder-container">
+
+
+        <!-- FOUNDER IMAGE -->
+
+        <div class="founder-image">
+
+            <img src="images/hamza.jpg"
+            alt="Hamza - Founder and CEO of TFD Motors">
+
+        </div>
+
+
+        <!-- FOUNDER INFORMATION -->
+
+        <div class="founder-info">
+
+            <h2>HAMZA</h2>
+
+            <h3 data-i18n="founderPosition">
+                FOUNDER & CEO
+            </h3>
+
+            <div class="founder-line"></div>
+
+
+            <p data-i18n="founderDescription">
+
+                The visionary behind TFD Motors, Hamza leads
+                the company's strategic direction and development.
+
+                With a commitment to quality, innovation and
+                customer satisfaction, he works to strengthen
+                local manufacturing and deliver reliable products.
+
+            </p>
+
+
+            <!-- VALUES -->
+
+            <div class="founder-values">
+
+
+                <div class="founder-value">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <h4 data-i18n="leadership">
+                        Leadership
+                    </h4>
+
+                </div>
+
+
+                <div class="founder-value">
+
+                    <i class="fa-solid fa-lightbulb"></i>
+
+                    <h4 data-i18n="innovation">
+                        Innovation
+                    </h4>
+
+                </div>
+
+
+                <div class="founder-value">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <h4 data-i18n="quality">
+                        Quality
+                    </h4>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="founder-footer">
+
+        <span></span>
+
+        TFD MOTORS | MADE IN ALGERIA
+
+        <span></span>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     LANGUAGE SCRIPT
+============================== -->
+
+<script>
+
+const aboutTranslations = {
+
+    EN: {
+
+        home: "Home",
+        about: "About Us",
+        products: "Products",
+        contact: "Contact",
+
+        aboutTitle: 'ABOUT <span>TFD MOTORS</span>',
+
+        aboutDescription:
+        "Discover our journey, our vision and our commitment to delivering quality products and supporting local manufacturing in Algeria.",
+
+        whoWeAre: 'WHO <span>WE ARE</span>',
+
+        companyDescription:
+        "TFD Motors is an Algerian company committed to the development and manufacturing of automotive and motorcycle products. Our goal is to provide reliable solutions, maintain high quality standards and contribute to the growth of local industry.",
+
+        meetFounder:
+        'MEET OUR <span>FOUNDER</span>',
+
+        founderPosition: "FOUNDER & CEO",
+
+        founderDescription:
+        "The visionary behind TFD Motors, Hamza leads the company's strategic direction and development. With a commitment to quality, innovation and customer satisfaction, he works to strengthen local manufacturing and deliver reliable products.",
+
+        leadership: "Leadership",
+        innovation: "Innovation",
+        quality: "Quality"
+
+    },
+
+
+    FR: {
+
+        home: "Accueil",
+        about: "À propos",
+        products: "Produits",
+        contact: "Contact",
+
+        aboutTitle:
+        'À PROPOS DE <span>TFD MOTORS</span>',
+
+        aboutDescription:
+        "Découvrez notre parcours, notre vision et notre engagement envers la qualité et le développement de l'industrie locale en Algérie.",
+
+        whoWeAre:
+        'QUI <span>SOMMES-NOUS</span>',
+
+        companyDescription:
+        "TFD Motors est une entreprise algérienne engagée dans le développement et la fabrication de produits automobiles et motocyclistes. Notre objectif est de proposer des solutions fiables et de contribuer à la croissance de l'industrie locale.",
+
+        meetFounder:
+        'RENCONTREZ NOTRE <span>FONDATEUR</span>',
+
+        founderPosition:
+        "FONDATEUR & PDG",
+
+        founderDescription:
+        "À l'origine de TFD Motors, Hamza dirige la stratégie et le développement de l'entreprise. Engagé envers la qualité, l'innovation et la satisfaction client, il œuvre pour renforcer la fabrication locale et proposer des produits fiables.",
+
+        leadership: "Leadership",
+        innovation: "Innovation",
+        quality: "Qualité"
+
+    },
+
+
+    AR: {
+
+        home: "الرئيسية",
+        about: "من نحن",
+        products: "المنتجات",
+        contact: "اتصل بنا",
+
+        aboutTitle:
+        'حول <span>TFD MOTORS</span>',
+
+        aboutDescription:
+        "اكتشف مسيرتنا ورؤيتنا والتزامنا بتقديم منتجات عالية الجودة ودعم الصناعة المحلية في الجزائر.",
+
+        whoWeAre:
+        'من <span>نحن</span>',
+
+        companyDescription:
+        "TFD Motors شركة جزائرية تعمل على تطوير وتصنيع منتجات السيارات والدراجات النارية. نسعى إلى تقديم حلول موثوقة والحفاظ على معايير الجودة والمساهمة في نمو الصناعة المحلية.",
+
+        meetFounder:
+        'تعرّف على <span>مؤسسنا</span>',
+
+        founderPosition:
+        "المؤسس والمدير التنفيذي",
+
+        founderDescription:
+        "حمزة هو مؤسس TFD Motors، ويقود التوجه الاستراتيجي وتطوير الشركة. ومن خلال التزامه بالجودة والابتكار ورضا العملاء، يعمل على تعزيز التصنيع المحلي وتقديم منتجات موثوقة.",
+
+        leadership: "القيادة",
+        innovation: "الابتكار",
+        quality: "الجودة"
+
+    }
+
+};
+
+
+function toggleLanguages() {
+
+    const menu = document.getElementById("language-menu");
+
+    menu.classList.toggle("show");
+
+}
+
+
+function selectLanguage(language) {
+
+    const translations = aboutTranslations[language];
+
+    document.querySelectorAll("[data-i18n]").forEach(element => {
+
+        const key = element.getAttribute("data-i18n");
+
+        if (translations[key]) {
+
+            element.innerHTML = translations[key];
+
+        }
+
+    });
+
+    document.getElementById("current-language").textContent = language;
+
+    document.documentElement.lang =
+        language === "AR" ? "ar" :
+        language === "FR" ? "fr" : "en";
+
+    document.documentElement.dir =
+        language === "AR" ? "rtl" : "ltr";
+
+    document.getElementById("language-menu")
+        .classList.remove("show");
+
+}
+
+
+// Close language menu when clicking outside
+
+document.addEventListener("click", function(event) {
+
+    const dropdown = document.querySelector(".language-dropdown");
+
+    if (!dropdown.contains(event.target)) {
+
+        document.getElementById("language-menu")
+            .classList.remove("show");
+
+    }
+
+});
+
+</script>
+
+
+</body>
+</html>
