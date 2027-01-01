@@ -1262,3 +1262,21 @@ img, video {
 .learn-more {
     margin-top: 20px;
 }
+/* Protect all website images */
+img {
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Prevent image selection */
+img, picture {
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
+/* Disable text selection on images */
+img::selection {
+    background: transparent;
+}
