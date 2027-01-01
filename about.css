@@ -391,3 +391,43 @@ html[dir="rtl"] .founder-value {
 html[dir="rtl"] .founder-value:last-child {
     border-left: none;
 }
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: var(--white);
+    margin: 5px 0;
+    border-radius: 3px;
+}
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .navbar nav {
+        display: none;
+    }
+
+    .navbar nav.active {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #111;
+        padding: 20px;
+        z-index: 1000;
+    }
+}
