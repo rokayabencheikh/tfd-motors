@@ -1259,3 +1259,6 @@ img, video {
     object-fit: contain;
     border-radius: 10px;
 }
+.learn-more {
+    margin-top: 20px;
+}
