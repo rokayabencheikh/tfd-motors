@@ -1259,3 +1259,21 @@ img, video {
     object-fit: contain;
     border-radius: 10px;
 }
+.learn-more-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 30px;
+    background: #d94827;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.learn-more-btn:hover {
+    background: #ff6b3d;
+    transform: translateY(-3px);
+}
