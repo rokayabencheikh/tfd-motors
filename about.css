@@ -496,19 +496,19 @@ html[dir="rtl"] .founder-value:last-child {
 @media (min-width: 901px) {
 
     .about-hero h1 {
-        font-size: 44px !important;
+        font-size: 30px !important;
     }
 
     .company-info h2 {
-        font-size: 32px !important;
+        font-size: 30px !important;
     }
 
     .founder-title {
-        font-size: 36px !important;
+        font-size: 30px !important;
     }
 
     .founder-info h2 {
-        font-size: 52px !important;
+        font-size: 42px !important;
     }
 
     .founder-info h3 {
