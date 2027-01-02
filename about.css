@@ -171,7 +171,7 @@
 ===================================== */
 
 .founder-info h2 {
-    font-size: 52px;
+    font-size: 10px;
     font-weight: 900;
     letter-spacing: 2px;
 }
@@ -491,27 +491,4 @@ html[dir="rtl"] .founder-value:last-child {
         padding: 10px;
     }
 }
-/* FIX DESKTOP ABOUT HEADINGS */
 
-@media (min-width: 901px) {
-
-    .about-hero h1 {
-        font-size: 30px !important;
-    }
-
-    .company-info h2 {
-        font-size: 30px !important;
-    }
-
-    .founder-title {
-        font-size: 30px !important;
-    }
-
-    .founder-info h2 {
-        font-size: 42px !important;
-    }
-
-    .founder-info h3 {
-        font-size: 25px !important;
-    }
-}
