@@ -79,7 +79,7 @@
 }
 
 .company-info h2 {
-    font-size: 38px;
+    font-size: 32px;
     margin-bottom: 20px;
 }
 
@@ -121,7 +121,7 @@
 
 .founder-title {
     text-align: center;
-    font-size: 45px;
+    font-size: 36px;
     font-weight: 900;
     margin-bottom: 65px;
 }
@@ -171,14 +171,14 @@
 ===================================== */
 
 .founder-info h2 {
-    font-size: 70px;
+    font-size: 52px;
     font-weight: 900;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
 }
 
 .founder-info h3 {
     color: #f45b0b;
-    font-size: 32px;
+    font-size: 25px;
     font-style: italic;
 
     margin: 10px 0 30px;
@@ -307,7 +307,7 @@
     }
 
     .about-hero h1 {
-        font-size: 34px;
+        font-size: 30px;
     }
 
     .about-hero p {
@@ -324,7 +324,7 @@
     }
 
     .company-info h2 {
-        font-size: 30px;
+        font-size: 26px;
     }
 
 
@@ -333,7 +333,7 @@
     }
 
     .founder-title {
-        font-size: 29px;
+        font-size: 25px;
         margin-bottom: 40px;
     }
 
@@ -342,11 +342,11 @@
     }
 
     .founder-info h2 {
-        font-size: 43px;
+        font-size: 36px;
     }
 
     .founder-info h3 {
-        font-size: 22px;
+        font-size: 20px;
     }
 
     .founder-info p {
